@@ -14,8 +14,8 @@ venv/
 data/raw/*
 !data/raw/.gitkeep
 
-# Output Jupyter ingombranti
-*.ipynb_checkpoints
+# File di lavoro personale (non da versionare)
+Project_Status.md
 
 # Sistema operativo
 .DS_Store
