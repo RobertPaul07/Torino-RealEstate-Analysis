@@ -135,7 +135,7 @@ Robert Amariei — junior data analyst, in cerca di lavoro nel settore Data Scie
 
 - 📧 robert.amariei.07@gmail.com
 
-Progetto realizzato come portfolio dopo il completamento del corso "Analisi dei dati con Python" presso Davante (250 ore, marzo 2026).
+Progetto realizzato come portfolio dopo il completamento del corso "Analisi dei dati con Python" presso Davante (400 ore, marzo 2026).
 
 ---
 
